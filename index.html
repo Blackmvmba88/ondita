@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ONDA</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <canvas id="canvas"></canvas>
+
+    <div class="controls">
+      <button id="startBtn">Start</button>
+      <button id="stopBtn">Stop</button>
+      <select id="modeSelect" aria-label="Visualizer mode">
+        <option value="dj">DJ Mode</option>
+      </select>
+      <button id="recordBtn">🔴 Record</button>
+      <button id="stopRecordBtn">⏹ Stop</button>
+      <span id="status">Ready</span>
+    </div>
+
+    <script type="module">
+      import { Visualizer } from './core/visualizer.js'
+
+      window.visualizer = new Visualizer(document.getElementById('canvas'))
+    </script>
+    <script type="module" src="/ui/controls.js"></script>
+  </body>
+</html>
